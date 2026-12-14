@@ -144,10 +144,12 @@ FLAGSHIP_KEYWORDS = (
     "milo",
 )
 
-# Verified physical GS1 overrides where AEON naming ("Special") collides with another variant.
+# Verified physical GS1 overrides where AEON naming collides or lacks an OpenFacts row.
 EXACT_SKU_OVERRIDES = {
     "indomie goreng special 86gr": "0089686010824",
     "indomie ayam bawang 69 gr": "0089686010015",
+    "montiss facial tissue 2ply 250s": "8993163502158",
+    "caplang minyak kayu putih plus 120ml": "8993176110067",
 }
 
 PACK_RE = re.compile(
