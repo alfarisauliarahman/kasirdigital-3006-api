@@ -28,9 +28,9 @@
 <body>
   <h1>KasirDigital 3006 Catalog API</h1>
   <p class="meta">
-    Static REST JSON API serving <strong>27,107</strong> Indonesian retail products
-    across <strong>1,356</strong> paginated pages and <strong>84</strong> categories.
-    Snapshot: <code>aeon-20261126</code>.
+    Static REST JSON API serving <strong>27,500</strong> real-barcode Southeast Asian &amp; Indonesian retail products (Open Food/Beauty/Products/PetFood Facts)
+    across <strong>1,375</strong> paginated pages and <strong>10</strong> categories.
+    Snapshot: <code>openfacts-sea-20261214</code>.
   </p>
 
   <h2>Endpoints</h2>
@@ -45,35 +45,35 @@
       </tr>
       <tr>
         <td><a href="pages/1.json"><code>GET /pages/{page}.json</code></a></td>
-        <td>Paginated product slice (20 items/page, <code>1..1356</code>, non-21+ sorted A&ndash;Z first)</td>
+        <td>Paginated product slice (20 items/page, <code>1..1375</code>)</td>
       </tr>
       <tr>
         <td><a href="categories.json"><code>GET /categories.json</code></a></td>
-        <td>Named retail categories sorted A&ndash;Z with 21+ categories at the end</td>
+        <td>Named retail categories sorted A&ndash;Z</td>
       </tr>
       <tr>
-        <td><a href="by-category/tea.json"><code>GET /by-category/{key}.json</code></a></td>
-        <td>All products belonging to category <code>{key}</code> (e.g. <code>tea.json</code>)</td>
+        <td><a href="by-category/minuman.json"><code>GET /by-category/{key}.json</code></a></td>
+        <td>All products belonging to category <code>{key}</code> (e.g. <code>minuman.json</code>)</td>
       </tr>
       <tr>
         <td><a href="products.json"><code>GET /products.json</code></a></td>
-        <td>Full minified catalog (27,107 products) for bulk sync</td>
+        <td>Full minified catalog (27,500 products) for barcode lookup &amp; search</td>
       </tr>
     </tbody>
   </table>
 
   <h2>Product Schema (10 fields)</h2>
   <pre><code>{
-  "id": "aeon-198798",
-  "sku": "9530966",
-  "name": "100 Plus Active Isotonic Drink Pet 350Ml",
-  "price": 6800,
+  "id": "off-8886008101053",
+  "sku": "8886008101053",
+  "name": "Aqua Botol 600 ml",
+  "price": 0,
   "original_price": null,
   "currency": "IDR",
-  "category_key": "energy-isotonic-drinks",
-  "category": "Energy &amp; Isotonic Drinks",
-  "quantity_text": ["350Ml"],
-  "image_url": "https://..."
+  "category_key": "minuman",
+  "category": "Minuman",
+  "quantity_text": ["600 ml"],
+  "image_url": "https://images.openfoodfacts.org/..."
 }</code></pre>
 </body>
 </html>
